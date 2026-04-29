@@ -1,0 +1,6 @@
+u1|ramini|ramini@example.com|Ramini Perera|0771234567|2026-04-01T10:00:00Z|user123
+u2|kasun|kasun@example.com|Kasun Silva|0772345678|2026-04-02T10:00:00Z|user123
+u3|ayesha|ayesha@example.com|Ayesha Fernando|0773456789|2026-04-03T10:00:00Z|user123
+u4|nimal|nimal@example.com|Nimal Jayawardena|0774567890|2026-04-04T10:00:00Z|user123
+a66954cf-f06a-4135-9ce6-e0eee75db840|vindana|vindanalokka@gmail.com|Vindana Lokka|0707348236|2026-04-23T16:44:21.955653310Z|vindana123
+18f1a2da-5bd9-40a5-b5e1-3ad168325541|arindu|arindu@gmail.com|Arindu Divisekara|07843527|2026-04-24T13:23:12.307980792Z|arindu123
